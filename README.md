@@ -17,7 +17,7 @@ CompTIA A+ certified IT professional with hands-on experience in Active Director
 <h2>Projects</h2>
 
 - Packet Tracer Lab Simulation  
-  - https://github.com/d3f4ult-R3DNY5/Packet-Capture-Labs
+  - https://github.com/d3f4ult-R3DNY5/Packet-Tracer-Labs
 
 - Active Directory Home Lab  
   - https://github.com/d3f4ult-R3DNY5/Active-Directory-Project
