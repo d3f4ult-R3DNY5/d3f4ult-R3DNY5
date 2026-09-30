@@ -1,5 +1,5 @@
 <h1>Hi, I'm Rodrigues</h1>
-<p>IT Support Technician | IT Enthusiast</p>
+<p>IT Support Technician | IT Enthusiast | Network Support</p>
 
 <p>
 CompTIA A+ certified IT professional with hands-on experience in Active Directory, Windows support, networking, and troubleshooting. Focused on IT support and system administration tasks in Windows environments.
