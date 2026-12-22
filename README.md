@@ -8,7 +8,7 @@ CompTIA A+ certified IT professional with hands-on experience in Active Director
 <h2>Certifications</h2>
 
 <p>
-<img href= "www.google.com" src="https://img.shields.io/badge/CompTIA%20A%2B-Certified-red" />
+<img src="comptia-a-ce-certification.1.png" />
 <img src="https://img.shields.io/badge/Google-Cybersecurity%20Certificate-blue" />
 <img src="https://img.shields.io/badge/CompTIA%20Network%2B-In%20Progress-orange" />
 <img src="https://img.shields.io/badge/CCNA-In%20Progress-orange" />
