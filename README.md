@@ -11,8 +11,8 @@ CompTIA A+ certified IT professional with hands-on experience in Active Director
   <a href="https://www.credly.com/badges/c73ce7d0-b46b-431a-b3a7-c6d3a33b09a2/public_url" target="_blank">
     <img src="comptia-a-ce-certification.1.png" height="80" alt="CompTIA A+" />
   </a>
-  <a href="YOUR_GOOGLE_CREDLY_URL" target="_blank">
-    <img src="https://img.shields.io/badge/Google-Cybersecurity%20Certificate-blue" height="30" alt="Google Cybersecurity Certificate" />
+  <a href="https://www.credly.com/badges/59809d98-2cd0-40b8-9bb0-c3375c2ecfc4/public_url" target="_blank">
+    <img src="google-cybersecurity-professional-certificate-v-2.png" height="80" alt="Google Cybersecurity Certificate" />
   </a>
   <a href="https://www.credly.com/badges/e0f830d8-a641-428c-8532-c59721edd49a/public_url" target="_blank">
     <img src="ccna-cert.png" height="80" alt="CCNA" />
